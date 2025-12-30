@@ -1,0 +1,43 @@
+class Main {
+  
+    public static void main(String[] args) {
+    String first = "Java";
+    String second = "Python";
+    String third = "JavaScript";
+    String fourth="programming";
+    String fifth="Java";
+    String greet="Hi! cars";
+    int length=greet.length();
+    String joinedString= first.concat(fourth);
+    Boolean result1=first.equals(fifth);
+    Boolean result2= first.equals(second);
+    String str1="car component";
+    String   text="Java is a diffcult programming language";
+    String[] result= text.split("");
+    String str5="    Don't learn java programming language      ";
+    String str9="PYTHON IS A PROGRAMMING LANGUAGE";
+    String str10="learn c++";
+     double interest=882.256d;
+    String str88="a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z";
+    
+    System.out.println(first);   
+    System.out.println(second); 
+    System.out.println(third);
+    System.out.println("String:"+  greet);
+    System.out.println("Length:"+  length);
+    System.out.println("joinedString:" +joinedString);
+    System.out.println("String first and fifth are equals:"  +result1);
+    System.out.println("String first and second are equals:"+ result2); 
+    System.out.println(str1.replace('c','v'));
+    System.out.println("result =");
+    for(String str:result)
+    System.out.println(str + ", ");
+    System.out.println(str5.trim());
+    System.out.println(str9.toLowerCase());
+    System.out.println(str10.toUpperCase());
+    System.out.println(String.valueOf(interest));
+System.out.println(new StringBuilder(str88).reverse().toString());
+    
+      
+    }
+}
